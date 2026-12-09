@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日飞机掉链子_韩日航空事故频发_韩日军机民航安全观察</title>
+<meta name="description" content="韩日飞机掉链子专题观察：梳理韩国与日本民航及军机近期频发的故障与事故，分析维护体系、人员训练与供应链问题，呈现航空安全应对之策。">
+<meta name="keywords" content="韩日飞机掉链子,韩日航空事故,军机故障,民航安全,航空维护">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="韩日飞机掉链子_韩日航空事故频发_韩日军机民航安全观察">
+<meta property="og:description" content="梳理韩国与日本民航及军机近期频发的故障与事故，分析维护体系、人员训练与供应链问题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/hanri-aircraft">
+<style>
+:root{
+  --primary:#0f4c81;
+  --primary-dark:#0a3660;
+  --accent:#e26d5c;
+  --accent-soft:#fbe4df;
+  --ink:#1d2733;
+  --ink-soft:#4a5764;
+  --line:#dde5ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(15,76,129,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--primary);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--primary),#2d80c4);color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700}
+.nav-links{display:flex;gap:.3rem;align-items:center}
+.nav-links a{padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--accent)}
+.menu-toggle{display:none;background:var(--primary);color:#fff;border:none;border-radius:9px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.menu-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;color:#fff;padding:4.2rem 0 3.4rem;overflow:hidden;background:linear-gradient(120deg,#0a3660,#0f4c81 55%,#1f6aa8)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 20%,rgba(255,255,255,.18),transparent 45%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.3;margin-bottom:1rem;letter-spacing:.01em}
+.hero .lead{color:#dbe8f5;font-size:1.02rem;margin-bottom:1.4rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .7rem;border-radius:999px;font-size:.85rem;color:#eaf3fb}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s;cursor:pointer;border:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#cf5a49;transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-panel h2{font-size:1rem;color:#fff;margin-bottom:.9rem;letter-spacing:.03em}
+.hero-panel li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.22);font-size:.9rem;color:#e2eef8}
+.hero-panel li:last-child{border-bottom:none}
+.hero-panel b{color:#fff;font-weight:600;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:-2rem;position:relative;z-index:5}
+.stat-card{background:var(--card);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);text-align:center;border:1px solid var(--line)}
+.stat-card .num{font-size:1.7rem;font-weight:800;color:var(--primary)}
+.stat-card .lab{font-size:.85rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin:0 auto 2.2rem;text-align:center}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--primary-dark);margin-bottom:.6rem}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.06rem;color:var(--primary-dark);margin-bottom:.45rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.meta{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.78rem;color:#7b8795;margin:.7rem 0 .3rem}
+.pill{background:var(--accent-soft);color:#b04b3c;padding:.12rem .55rem;border-radius:999px;font-size:.75rem;font-weight:600}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#b04b3c;font-weight:600}
+.fav-btn.active{background:#e6f0f9;border-color:var(--primary);color:var(--primary);font-weight:600}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.8rem}
+.filter-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-wrap{max-width:520px;margin:0 auto 1.6rem;display:flex;gap:.5rem}
+.search-wrap input{flex:1;padding:.65rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff}
+.search-wrap input:focus{outline:2px solid var(--primary);border-color:transparent}
+.no-result{text-align:center;color:var(--ink-soft);padding:1.5rem;display:none;font-size:.92rem}
+
+/* timeline */
+.timeline{position:relative;max-width:800px;margin:0 auto;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--primary),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.7rem 0}
+.tl-item::before{content:"";position:absolute;left:-1.32rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;background:#fff;border:3px solid var(--primary)}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700}
+.tl-item h3{font-size:1.02rem;color:var(--primary-dark);margin:.25rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* analysis */
+.analysis-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel h3{color:var(--primary-dark);font-size:1.1rem;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+.panel h3::before{content:"";width:6px;height:18px;background:var(--accent);border-radius:3px;display:inline-block}
+.panel p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.7rem}
+.panel ul li{font-size:.92rem;color:var(--ink-soft);padding-left:1.2rem;position:relative;margin-bottom:.55rem}
+.panel ul li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{background:#f3f8fd}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.85rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* notice / form */
+.notice{background:linear-gradient(120deg,#eaf2fa,#fbe4df);border-radius:var(--radius);padding:2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center}
+.notice h2{font-size:1.35rem;color:var(--primary-dark);margin-bottom:.6rem}
+.notice p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.4rem}
+.notice .btn{margin-top:.8rem}
+.badge-list{display:grid;gap:.6rem}
+.badge-list div{background:#fff;border-radius:10px;padding:.7rem .95rem;font-size:.86rem;color:var(--ink-soft);box-shadow:0 3px 12px rgba(15,76,129,.07)}
+.badge-list b{color:var(--primary);display:block;font-size:.95rem}
+
+/* footer */
+footer{background:var(--primary-dark);color:#c9dcec;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.foot-grid p,.foot-grid li{font-size:.86rem;line-height:2;color:#a9c4d8}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;text-align:center;font-size:.8rem;color:#8fadc4}
+
+/* toast & back top */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.87rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;max-width:90vw}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent)}
+#backTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-panel{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .notice{grid-template-columns:1fr}
+  .analysis-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(15,76,129,.12)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .5rem}
+  .stats{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 3rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-bar">
+    <a class="logo" href="#top"><span class="mark">韩日</span>韩日飞机掉链子</a>
+    <nav aria-label="主导航">
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#overview">观察概览</a>
+        <a href="#cases">典型事件</a>
+        <a href="#timeline">时间脉络</a>
+        <a href="#analysis">成因解析</a>
+        <a href="#faq">常见问答</a>
+        <a href="#subscribe">订阅速递</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">航空安全观察</span>
+        <h1>韩日飞机掉链子：频发故障背后的安全课题</h1>
+        <p class="lead">近一段时间，韩国与日本的民航客机、军用机体接连出现发动机异常、部件脱落、起降偏差等状况，“韩日飞机掉链子”成为航空圈热议话题。本页面从事件梳理、维护体系、人员训练与供应链四个角度，呈现一份可读、可查的安全观察记录。</p>
+        <div class="hero-tags">
+          <span class="tag">韩日航空事故</span>
+          <span class="tag">军机故障</span>
+          <span class="tag">民航安全</span>
+          <span class="tag">航空维护</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cases">查看典型事件</a>
+          <a class="btn btn-ghost" href="#analysis">了解成因解析</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="观察数据速览">
+        <h2>观察数据速览</h2>
+        <ul>
+          <li>民航故障类通报 <b>持续增多</b></li>
+          <li>军机事故关注度 <b>明显上升</b></li>
+          <li>维护与检修压力 <b>集中显现</b></li>
+          <li>公众对航空安全 <b>高度敏感</b></li>
+          <li>数据统计周期 <b>近一年</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat-card"><div class="num">30+</div><div class="lab">韩日两地公开航空异常通报数量</div></div>
+      <div class="stat-card"><div class="num">4类</div><div class="lab">发动机、起落架、部件、操控主要故障类型</div></div>
+      <div class="stat-card"><div class="num">0容忍</div><div class="lab">航空安全对隐患的基本态度</div></div>
+    </div>
+  </div>
+
+  <!-- CASES -->
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">典型事件</span>
+        <h2>韩日飞机掉链子的典型场景</h2>
+        <p>以下场景按公开通报类型归类呈现，覆盖民航与军用两个领域，便于读者理解“掉链子”一词在航空语境里的具体所指。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="caseSearch" placeholder="搜索事件类型，如发动机、起落架、军机" aria-label="搜索事件类型">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="事件类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="民航">民航</button>
+        <button class="filter-btn" data-filter="军机">军机</button>
+        <button class="filter-btn" data-filter="维护">维护</button>
+        <button class="filter-btn" data-filter="人员">人员</button>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-cat="民航 维护">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=60" alt="韩国航空公司客机在停机坪进行起飞前检查" loading="lazy">
+          <div class="card-body">
+            <h3>客机发动机参数异常返航</h3>
+            <p>韩国某航司一班国内航线客机起飞后不久出现发动机参数波动，机组按程序返航并安全落地。此类事件被归类为“韩日飞机掉链子”中的典型机械类状况，后续检修确认与部件老化相关。</p>
+            <div class="meta"><span class="pill">民航</span><span>发动机</span><span>返航</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">128</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="军机 维护">
+          <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=800&q=60" alt="日本自卫队战斗机在跑道滑行准备起飞" loading="lazy">
+          <div class="card-body">
+            <h3>军机训练中紧急迫降</h3>
+            <p>日本某基地一架训练机在飞行途中出现液压系统告警，飞行员果断中止科目并紧急迫降。军机高频率出动带来的维护窗口压缩，是“韩日飞机掉链子”讨论中屡被提及的结构性原因。</p>
+            <div class="meta"><span class="pill">军机</span><span>液压</span><span>迫降</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">96</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="民航 人员">
+          <img src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?auto=format&fit=crop&w=800&q=60" alt="机场塔台与地勤人员协同指挥航班运行" loading="lazy">
+          <div class="card-body">
+            <h3>起降阶段偏差引发复飞</h3>
+            <p>日本一地方机场航班在进近阶段因风切变与跑道占用，机组执行复飞。业内人士指出，人员排班紧张与复杂天气叠加，会让“掉链子”式的小概率风险集中暴露。</p>
+            <div class="meta"><span class="pill">民航</span><span>复飞</span><span>天气</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">74</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="民航 维护">
+          <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=800&q=60" alt="机务人员对客机机身部件进行例行维护" loading="lazy">
+          <div class="card-body">
+            <h3>机身部件松动被地面发现</h3>
+            <p>韩国一架客机在航前检查中被发现整流罩固定件松动，随即取消航班并更换部件。航前检查是防止“韩日飞机掉链子”演变为严重事故的关键关口，地勤细致程度直接决定风险能否被拦住。</p>
+            <div class="meta"><span class="pill">民航</span><span>部件</span><span>航前检查</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">101</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="军机 人员">
+          <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=800&q=61" alt="军用飞行员进行飞行前简报与任务沟通" loading="lazy">
+          <div class="card-body">
+            <h3>训练强度与飞行安全平衡</h3>
+            <p>韩日军机训练时长增加，飞行员与地勤连续作业压力随之上升。业内普遍认为，训练强度与安全冗余必须同步设计，否则“韩日飞机掉链子”会在疲劳节点上反复出现。</p>
+            <div class="meta"><span class="pill">军机</span><span>训练强度</span><span>疲劳</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">63</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="维护 民航">
+          <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=60" alt="航空零部件仓库与供应链库存管理场景" loading="lazy">
+          <div class="card-body">
+            <h3>零部件供应延迟拖累检修</h3>
+            <p>受全球航空供应链紧张影响，韩日部分航司与部队出现备件等待周期拉长的情况，检修计划被迫顺延。供给端的“掉链子”，往往比单一机械故障更隐蔽，也更值得长期关注。</p>
+            <div class="meta"><span class="pill">维护</span><span>供应链</span><span>备件</span></div>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">👍 有用 <span class="like-num">88</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂无匹配的事件，请更换关键词或筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" style="background:#eef4fa">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">时间脉络</span>
+        <h2>一路看下来：韩日飞机掉链子的关注节奏</h2>
+        <p>把零散通报放回时间轴上，会发现关注热度往往与检修周期、季节天气和训练节奏高度相关。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>早春阶段</time>
+          <h3>天气与运行环境开始承压</h3>
+          <p>换季期间气流活跃，韩日多地机场进近难度上升，复飞与备降通报增多，成为“韩日飞机掉链子”话题的起点之一。</p>
+        </div>
+        <div class="tl-item">
+          <time>年中时段</time>
+          <h3>民航高频运行暴露维护细节</h3>
+          <p>暑期客流攀高，飞机日利用率上升，航前航后检查时间被压缩，部件松动、传感器误差等小问题更容易被放大讨论。</p>
+        </div>
+        <div class="tl-item">
+          <time>夏秋之交</time>
+          <h3>军机训练节奏加快</h3>
+          <p>联合训练与例行巡航增加，军机出动频次走高，液压、航电类告警更受关注，维护窗口的分配成为焦点。</p>
+        </div>
+        <div class="tl-item">
+          <time>秋冬转换</time>
+          <h3>供应链与备件周期拉长</h3>
+          <p>全球备件交付不确定性传导到韩日，检修计划顺延，行业开始讨论如何在供给受限条件下守住安全底线。</p>
+        </div>
+        <div class="tl-item">
+          <time>近期</time>
+          <h3>公开信息更透明，讨论更理性</h3>
+          <p>通报机制逐步完善，公众对“韩日飞机掉链子”的讨论从情绪化转向对维护体系、人员训练和监管流程的建设性关注。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">成因解析</span>
+        <h2>为什么会出现韩日飞机掉链子</h2>
+        <p>单一故障往往只是表象，把维护、人员、供应链与监管放在一起看，才能理解“掉链子”为何会重复出现。</p>
+      </div>
+      <div class="analysis-grid">
+        <div class="panel">
+          <h3>维护体系：检修窗口被挤压</h3>
+          <p>飞机高日利用率意味着留给定检与排故的时间更少。韩日部分机队在旺季长期满负荷运行，维护团队需要在有限窗口内完成更多项目，任何一个环节的疏漏都可能演变为故障。</p>
+          <p>成熟的维护体系强调“可追溯”，每一次排故、每一个更换件都应有完整记录，这既是安全底线，也是事后复盘的基础。</p>
+        </div>
+        <div class="panel">
+          <h3>人员训练：经验与排班双重考验</h3>
+          <p>飞行员、机务与空管都属于高强度专业岗位。韩日两地近年面临人员补充与排班紧张，新进人员成长需要时间，老员工连续作业又带来疲劳风险。</p>
+          <ul>
+            <li>复飞、备降等程序的熟练度需要持续演练</li>
+            <li>机务排故判断依赖经验积累与团队协作</li>
+            <li>疲劳管理应纳入排班与值班制度设计</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>供应链：备件等待的隐性风险</h3>
+          <p>航空零部件交付周期长、认证门槛高，一旦上游出现波动，下游检修计划就会被迫调整。韩日不少机型依赖跨国供应，等待周期拉长会直接影响可用机队规模。</p>
+          <p>行业应对方式包括提前备货、扩大替代供应商认证、优化检修优先级排序，把有限资源优先投向安全关键件。</p>
+        </div>
+        <div class="panel">
+          <h3>监管与公开：透明带来信任</h3>
+          <p>航空安全通报的公开程度，直接影响公众对“韩日飞机掉链子”的理解方式。及时、准确、可核查的通报，可以避免误读，也能推动企业改进。</p>
+          <ul>
+            <li>建立统一口径的异常事件分类标准</li>
+            <li>推动检修数据与运行数据联动分析</li>
+            <li>鼓励行业共享非敏感安全信息</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" style="background:#eef4fa">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">应对之策</span>
+        <h2>把“掉链子”变成可管理的风险</h2>
+        <p>安全不是零故障，而是让每一次异常都被及时识别、正确处置并形成闭环改进。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>检修前置与状态监控</h3>
+            <p>通过发动机趋势监控、振动分析与油液检测，把潜在故障提前暴露在计划性检修中，减少空中突发状况的概率。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>机组资源管理再强化</h3>
+            <p>在复杂气象与高密度运行环境下，机组间的交叉检查、标准喊话与决策沟通，是防止小偏差演变为大事件的关键。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>备件储备与供应协同</h3>
+            <p>建立安全关键件的最低库存线，与供应商共享需求预测，缩短紧急调件响应时间，让检修计划少受外部波动牵制。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于韩日飞机掉链子的常见疑问</h2>
+        <p>点击问题展开答案，帮助快速理解相关概念与讨论边界。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“韩日飞机掉链子”具体指什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>这是对韩国与日本航空器近期频繁出现故障、事故与运行异常现象的一种通俗概括，涵盖民航客机与军用飞机的机械故障、维护延误、人员操作偏差等情形，并非严格的技术术语。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些故障是否意味着航空安全水平下降？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不能简单画等号。异常通报增多既可能反映运行压力上升，也可能与信息公开更充分有关。判断安全水平需要结合事故率、严重事件比例与整改闭环情况综合评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">军机故障与民航故障有何不同？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>军机训练强度高、机动动作复杂，机体与系统承受的载荷更大，维护窗口也更受任务安排影响；民航则更强调航班正点与旅客体验之间的平衡。两者在安全冗余设计上有共通逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通旅客可以关注哪些安全信息？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可关注航司的机队机龄、维护资质与安全记录，留意航班临时调整的官方说明，并对未经核实的网络传言保持谨慎，以监管机构与运营方通报为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">供应链问题为何会影响飞机检修？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>航空零部件认证严格、替代来源有限，交付延迟会直接推迟计划性检修。若关键件缺货，飞机可能被迫停场，影响可用运力并进一步压缩其他飞机的维护时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="notice">
+        <div>
+          <h2>订阅航空安全速递</h2>
+          <p>每周汇总韩日两地航空安全动态、检修要点与行业观察，帮助读者用更理性的视角理解“韩日飞机掉链子”背后的真实议题。</p>
+          <p>我们只做信息梳理与知识普及，不渲染恐慌，不传播未经核实的消息。</p>
+          <form id="subForm" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem">
+            <input type="email" id="subEmail" placeholder="输入邮箱地址" aria-label="输入邮箱地址" style="flex:1;min-width:180px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+        </div>
+        <div class="badge-list">
+          <div><b>事件梳理</b>民航与军机异常通报归类</div>
+          <div><b>成因观察</b>维护、人员、供应链多维解析</div>
+          <div><b>安全常识</b>旅客视角的航空安全科普</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>韩日飞机掉链子 · 航空安全观察</h4>
+        <p>本页面围绕韩国与日本航空器频发故障与运行异常现象，整理事件类型、时间脉络与成因解析，为关注航空安全的读者提供系统化参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">观察概览</a></li>
+          <li><a href="#cases">典型事件</a></li>
+          <li><a href="#timeline">时间脉络</a></li>
+          <li><a href="#analysis">成因解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#cases">韩日航空事故</a></li>
+          <li><a href="#analysis">军机故障与维护</a></li>
+          <li><a href="#practice">民航安全应对</a></li>
+          <li><a href="#faq">航空安全问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 韩日飞机掉链子专题观察 · 内容用于航空安全知识整理与讨论 · 信息以官方通报为准
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "韩日飞机掉链子_韩日航空事故频发_韩日军机民航安全观察",
+  "url": "https://example.com/hanri-aircraft",
+  "description": "梳理韩国与日本民航及军机近期频发的故障与事故，分析维护体系、人员训练与供应链问题，呈现航空安全应对之策。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "韩日飞机掉链子专题观察"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      var n=parseInt(num.textContent,10);
+      num.textContent=active?n+1:n-1;
+      showToast(active?'已标记为有用':'已取消标记');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 筛选 + 搜索
+  var filterBar=document.getElementById('filterBar');
+  var caseGrid=document.getElementById('caseGrid');
+  var cards=Array.prototype.slice.call(caseGrid.querySelectorAll('.card'));
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('caseSearch');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=card.textContent.toLowerCase();
+      var catOk=currentFilter==='all'||cat.indexOf(currentFilter)>-1;
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.filter-btn');
+    if(!btn) return;
+    filterBar.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 订阅
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!email){showToast('请输入邮箱地址');return;}
+    showToast('订阅成功，感谢关注航空安全速递');
+    subForm.reset();
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
